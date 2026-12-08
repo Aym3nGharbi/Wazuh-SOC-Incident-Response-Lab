@@ -1,0 +1,24 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+# Raw evidence, logs and VM artifacts
+*.log
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.qcow2
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/

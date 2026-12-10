@@ -1,4 +1,10 @@
+![Wazuh SOC Incident Response Lab — security events flow through analysis, response and recovery](assets/soc-incident-response-banner.svg)
+
 # Wazuh SOC Incident Response Lab
+
+![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-1670A6) ![Linux](https://img.shields.io/badge/Platform-Linux-36566B) ![Incident response](https://img.shields.io/badge/Focus-Incident%20Response-087F8C) ![Academic lab](https://img.shields.io/badge/Context-Academic%20Lab-146257)
+
+[Architecture](#lab-architecture) · [Incident lifecycle](#incident-response-lifecycle) · [Results](#soc-performance-metrics) · [Deliverables](#project-deliverables)
 
 An academic incident response case study following one controlled SSH password-guessing scenario through detection, triage, containment and technical recovery. The three-person team used Wazuh as a SIEM and applied incident management principles inspired by ISO/IEC 27035. The exercise is not an ISO certification or a production SOC deployment.
 
@@ -93,7 +99,7 @@ The team verified legitimate administrative SSH access, active SSH and Wazuh ser
 
 ## Incident Timeline
 
-Times are local to Tunisia (UTC+1) on 29 November 2026. Later milestones are reported to the nearest minute in the incident report; the presentation gives whole-second timestamps.
+Times are local to Tunisia (UTC+1) on 29 November 2026. The containment test is timestamped to the second in the report; its later summary reports recovery to the nearest minute. The presentation gives whole-second milestones.
 
 | Time | Documented event |
 |---|---|
@@ -118,16 +124,18 @@ Times are local to Tunisia (UTC+1) on 29 November 2026. Later milestones are rep
 | Technical recovery | Approximately 44 min 02 s after detection |
 | Priority | P3 — Moderate |
 
-The presentation reports the latter durations to the second, while the incident report rounds the associated milestones to minutes. All figures describe **one controlled academic scenario**; they are not production SOC averages, generalized detection rates or service-level guarantees.
+The presentation reports the latter durations to the second, based on the first alert and the stated milestones; the incident report reports the recovery milestone to the nearest minute. The containment test is shown at 17:50:00. These timestamps do not establish finer precision for the overall response. All figures describe **one controlled academic scenario**; they are not production SOC averages, generalized detection rates or service-level guarantees.
 
 ## Project Deliverables
 
-The French-language documents below preserve the original reports and presentation. They describe a temporary academic laboratory; review them before publication.
+The original French-language deliverables document the academic exercise.
 
-- [Incident Management Policy](docs/01_Incident_Management_Policy_FR.pdf)
-- [Incident Response Plan](docs/02_Incident_Response_Plan_FR.pdf)
-- [INC-001 Incident Report](docs/03_INC-001_Incident_Report_FR.pdf)
-- [Project Presentation](presentation/SOC_Incident_Response_Presentation_FR.pdf)
+| Deliverable | Purpose |
+|---|---|
+| [Incident Management Policy](docs/01_Incident_Management_Policy_FR.pdf) | Draft principles, scope and responsibilities awaiting approval. |
+| [Incident Response Plan](docs/02_Incident_Response_Plan_FR.pdf) | Draft roles, escalation criteria, evidence handling and response activities. |
+| [INC-001 Incident Report](docs/03_INC-001_Incident_Report_FR.pdf) | Incident qualification, technical evidence, response and recovery checks. |
+| [Project Presentation](presentation/SOC_Incident_Response_Presentation_FR.pdf) | Team organization, incident lifecycle, timeline and lessons learned. |
 
 ## Lessons Learned
 

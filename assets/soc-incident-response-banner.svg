@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Wazuh SOC Incident Response Lab</title>
+  <desc id="desc">A security operations dashboard connects event monitoring, incident analysis and protected recovery.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#10283b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2ed3df"/><stop offset="1" stop-color="#6be0aa"/></linearGradient>
+  </defs>
+  <rect width="1600" height="440" rx="20" fill="url(#bg)"/>
+  <path d="M0 410H1600" stroke="url(#accent)" stroke-width="4"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="76" y="95" fill="#6be0cf" font-size="21" font-weight="700" letter-spacing="3">SECURITY OPERATIONS · ACADEMIC CASE STUDY</text>
+    <text x="76" y="174" fill="#f4f9ff" font-size="55" font-weight="700">Wazuh SOC</text>
+    <text x="76" y="243" fill="#f4f9ff" font-size="55" font-weight="700">Incident Response Lab</text>
+    <text x="78" y="299" fill="#b9d5e3" font-size="25">Detection · Investigation · Response · Recovery</text>
+    <text x="78" y="365" fill="#74dcca" font-size="18" font-weight="600" letter-spacing="2">BUILD. BREAK. DEFEND. IMPROVE.</text>
+  </g>
+  <g transform="translate(1000 59)">
+    <rect x="0" y="0" width="500" height="310" rx="18" fill="#0b1c2c" stroke="#31546a" stroke-width="2"/>
+    <path d="M0 49H500" stroke="#31546a" stroke-width="2"/>
+    <circle cx="25" cy="25" r="5" fill="#40d6d4"/><circle cx="44" cy="25" r="5" fill="#547a8d"/><circle cx="63" cy="25" r="5" fill="#547a8d"/>
+    <g fill="none" stroke="#41677b" stroke-width="2"><path d="M32 101H170M32 142H170M32 183H170M32 224H170"/><path d="M353 101H468M353 142H468M353 183H468M353 224H468"/></g>
+    <g fill="#38ced2"><circle cx="32" cy="101" r="5"/><circle cx="32" cy="142" r="5"/><circle cx="32" cy="183" r="5"/><circle cx="32" cy="224" r="5"/></g>
+    <g fill="#6ce1ac"><rect x="360" y="91" width="78" height="7" rx="3"/><rect x="360" y="111" width="48" height="6" rx="3" opacity=".45"/><rect x="360" y="132" width="96" height="7" rx="3"/><rect x="360" y="152" width="60" height="6" rx="3" opacity=".45"/><rect x="360" y="173" width="69" height="7" rx="3"/><rect x="360" y="193" width="85" height="6" rx="3" opacity=".45"/></g>
+    <circle cx="250" cy="160" r="83" fill="#102f40" stroke="#2d8793" stroke-width="2"/>
+    <path d="M250 99 298 117v40c0 32-21 51-48 66-27-15-48-34-48-66v-40z" fill="#153d4b" stroke="#68e4c0" stroke-width="4"/>
+    <path d="m228 160 15 15 31-34" fill="none" stroke="#83f1d0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 267H434" stroke="#31546a" stroke-width="2"/><path d="M66 267h72l18-22 22 39 23-25 19 8h47l18-18 20 30 17-12h112" fill="none" stroke="#42d4cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
